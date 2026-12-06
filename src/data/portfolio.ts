@@ -107,14 +107,4 @@ export const portfolioItems: PortfolioItem[] = [
     url: "https://nvhphp.health",
     displayUrl: "nvhphp.health",
   },
-  {
-    name: "Tica Lubin",
-    category: "Portfolio · Personal Brand",
-    description:
-      "A quiet, type-led portfolio for a sustainability designer.",
-    image: "/portfolio/ticalubin.a886fe2d.png",
-    group: "web",
-    url: "https://ticalubin.com",
-    displayUrl: "ticalubin.com",
-  },
 ];

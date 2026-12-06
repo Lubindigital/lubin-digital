@@ -56,9 +56,9 @@ export function Hero() {
               animate="visible"
               className="font-display text-on-ink text-[clamp(2.5rem,6vw,4.5rem)] leading-[1.05] mb-6 text-balance"
             >
-              A site you own,{" "}
+              Custom Websites{" "}
               <span className="gradient-text">
-                and software that does the busywork.
+                and software that saves you time and money.
               </span>
             </motion.h1>
 
@@ -69,8 +69,8 @@ export function Hero() {
               animate="visible"
               className="text-on-ink-soft text-lg leading-[1.6] max-w-[48ch] mb-8"
             >
-              Websites designed and coded from scratch, plus the custom AI that
-              runs behind them.
+              Websites designed and coded from scratch, plus custom software that
+              takes the hand-work off your plate.
             </motion.p>
 
             <motion.div
