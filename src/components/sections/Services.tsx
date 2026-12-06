@@ -1,11 +1,14 @@
 "use client";
 
 import { motion } from "motion/react";
-import { practices } from "@/data/services";
+import { practices as defaults } from "@/data/services";
+import type { SiteContent } from "@/lib/lubin-content";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-export function Services() {
+export function Services({ c }: { c: SiteContent }) {
+  const items = [c.practice1Items, c.practice2Items, c.practice3Items];
+  const practices = defaults.map((d, i) => ({ ...d, practice: c.practices[i]?.practice ?? d.practice, tagline: c.practices[i]?.tagline ?? d.tagline, items: items[i] ?? d.items }));
   return (
     <section id="services" className="bg-canvas py-24 md:py-32">
       <div className="max-w-[1200px] mx-auto px-6">
@@ -17,9 +20,9 @@ export function Services() {
           transition={{ duration: 0.6, ease }}
           className="mb-16 max-w-[640px] md:mb-20"
         >
-          <p className="eyebrow text-accent mb-4">What I do</p>
+          <p className="eyebrow text-accent mb-4">{c.servicesEyebrow}</p>
           <h2 className="font-display text-4xl md:text-5xl text-ink leading-[1.05] text-balance">
-            Three things. I do all three myself.
+            {c.servicesTitle}
           </h2>
         </motion.div>
 

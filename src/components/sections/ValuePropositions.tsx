@@ -1,11 +1,13 @@
 "use client";
 
 import { motion } from "motion/react";
-import { differentiators } from "@/data/valuePropositions";
+import { differentiators as defaults } from "@/data/valuePropositions";
+import type { SiteContent } from "@/lib/lubin-content";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-export function ValuePropositions() {
+export function ValuePropositions({ c }: { c: SiteContent }) {
+  const differentiators = defaults.map((d, i) => ({ ...d, ...(c.differentiators[i] ?? {}) }));
   return (
     <section className="bg-canvas py-24 md:py-32">
       <div className="max-w-[1200px] mx-auto px-6">
@@ -16,9 +18,9 @@ export function ValuePropositions() {
           transition={{ duration: 0.6, ease }}
           className="max-w-[640px]"
         >
-          <p className="eyebrow text-accent mb-4">Why work with me</p>
+          <p className="eyebrow text-accent mb-4">{c.whyEyebrow}</p>
           <h2 className="font-display text-4xl md:text-5xl text-ink leading-[1.05]">
-            Three reasons to hire me
+            {c.whyTitle}
           </h2>
         </motion.div>
 

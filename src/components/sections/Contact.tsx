@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion } from "motion/react";
 import { Mail, Phone } from "lucide-react";
 import { CONTACT } from "@/lib/constants";
+import type { SiteContent } from "@/lib/lubin-content";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -22,7 +23,7 @@ function RequiredMark() {
   );
 }
 
-export function Contact() {
+export function Contact({ c }: { c: SiteContent }) {
   const [status, setStatus] = useState<Status>("idle");
   // Stamped on mount so the endpoint can reject anything submitted faster than
   // a person could read the form. Set in an effect rather than during render,
@@ -79,13 +80,12 @@ export function Contact() {
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6, ease }}
           >
-            <p className="eyebrow gradient-text mb-5">Get in touch</p>
+            <p className="eyebrow gradient-text mb-5">{c.contactEyebrow}</p>
             <h2 className="font-display text-4xl leading-[1.05] text-on-ink md:text-5xl">
-              Tell me what you&apos;re trying to build.
+              {c.contactTitle}
             </h2>
             <p className="mt-5 max-w-[42ch] text-lg leading-[1.65] text-on-ink-soft">
-              A few sentences is plenty. You&apos;ll hear back from me within a
-              day. No sales call.
+              {c.contactIntro}
             </p>
 
             <div className="mt-10 border-t border-hairline-on-ink pt-8">

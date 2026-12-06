@@ -1,0 +1,197 @@
+{
+  "heroEyebrow": "Independent Web & AI Studio",
+  "heroHeadline": "Custom Websites",
+  "heroHeadlineAccent": "and software that saves you time and money.",
+  "heroIntro": "Websites designed and coded from scratch, plus custom software that takes the hand-work off your plate.",
+  "heroPrimaryCtaLabel": "Start a project",
+  "heroSecondaryCtaLabel": "See the work →",
+  "heroClientsLabel": "Worked with",
+  "heroClients": [
+    "Tahoe Teas",
+    "ReForm Health",
+    "Avergent",
+    "NVHPHP",
+    "Tica Lubin"
+  ],
+  "servicesEyebrow": "What I do",
+  "servicesTitle": "Three things. I do all three myself.",
+  "practices": [
+    {
+      "_key": "pr1",
+      "practice": "Web Design & Build",
+      "tagline": "Drawn and coded from scratch. No templates."
+    },
+    {
+      "_key": "pr2",
+      "practice": "Custom AI Systems",
+      "tagline": "Software for the work you do by hand."
+    },
+    {
+      "_key": "pr3",
+      "practice": "Local Search",
+      "tagline": "Your Google listing is your first impression."
+    }
+  ],
+  "practice1Items": [
+    "Custom design, coded and yours to keep",
+    "Forms, payments, booking, an easy editor",
+    "Fixes after launch: text me, no ticket queue",
+    "Found on Google and AI search, built in"
+  ],
+  "practice2Items": [
+    "Content engines: one idea, every channel",
+    "Internal tools and dashboards",
+    "Plugged into your CRM, inbox, and Shopify"
+  ],
+  "practice3Items": [
+    "Profile fixed: category, hours, photos",
+    "Every review answered, plus a QR code for your counter",
+    "The same details on Google, Yelp, and your site"
+  ],
+  "workEyebrow": "Recent work",
+  "workTitle": "Selected work",
+  "aiGroupEyebrow": "AI systems",
+  "aiGroupTitle": "Software that runs on its own",
+  "webGroupEyebrow": "Websites",
+  "webGroupTitle": "Built to order, shipped fast",
+  "webGroupSubtitle": "Eight clients. Fast and clean on any phone.",
+  "webProjects": [
+    {
+      "_key": "wp1",
+      "name": "Tahoe Teas Storefront",
+      "category": "Ecommerce · Shopify",
+      "description": "A family tea company's Shopify store, in Tahoe City.",
+      "image": "/portfolio/tahoe-teas-site.e395332b.png",
+      "url": "https://tahoeteas.com"
+    },
+    {
+      "_key": "wp2",
+      "name": "Kauai Maintenance",
+      "category": "Website & Local SEO · Contracting",
+      "description": "A Kauai contractor since 1986, shown through their own job photos.",
+      "image": "/portfolio/kauai-maintenance.385dc6e9.png",
+      "url": "https://kauaimaintenance.com"
+    },
+    {
+      "_key": "wp3",
+      "name": "My Friend Does Weddings",
+      "category": "Website · Wedding Planning",
+      "description": "Oʻahu wedding planners, with prices up front.",
+      "image": "/portfolio/myfrienddoesweddings.b0ec31ee.png",
+      "url": "https://myfrienddoesweddings.com"
+    },
+    {
+      "_key": "wp4",
+      "name": "Stellar Brews",
+      "category": "Website · Café",
+      "description": "A Grass Valley coffee shop. Menu, hours, directions.",
+      "image": "/portfolio/stellarbrewsgv.f7d4e474.png",
+      "url": "https://stellarbrewsgv.com"
+    },
+    {
+      "_key": "wp5",
+      "name": "ReForm Health Alliance",
+      "category": "Brand & Website · Healthcare",
+      "description": "Brand, site, and SEO for a Nevada healthcare coalition.",
+      "image": "/portfolio/reformnv.8cb372e1.png",
+      "url": "https://reformnv.org"
+    },
+    {
+      "_key": "wp6",
+      "name": "Avergent",
+      "category": "Website & Brand · Benefits",
+      "description": "Site and brand system for a benefits firm.",
+      "image": "/portfolio/avergent.906893ed.png",
+      "url": "https://www.avergent.com"
+    },
+    {
+      "_key": "wp7",
+      "name": "NVHPHP",
+      "category": "Landing Page · Healthcare",
+      "description": "Launch page for Nevada's first High-Performing Health Plan.",
+      "image": "/portfolio/nvhphp.62a891ad.png",
+      "url": "https://nvhphp.health"
+    }
+  ],
+  "whyEyebrow": "Why work with me",
+  "whyTitle": "Three reasons to hire me",
+  "differentiators": [
+    {
+      "_key": "df1",
+      "kicker": "Speed",
+      "claim": "Live in two to three weeks.",
+      "proof": "No month-long discovery phase. No committee."
+    },
+    {
+      "_key": "df2",
+      "kicker": "Craft",
+      "claim": "Hand-built, line by line.",
+      "proof": "This page is the sample. Open it on your phone."
+    },
+    {
+      "_key": "df3",
+      "kicker": "Partnership",
+      "claim": "You talk to the person who builds it.",
+      "proof": "My phone number is on this page. That's the whole escalation path."
+    }
+  ],
+  "aboutEyebrow": "Who you're working with",
+  "aboutQuote": "I'd rather do the work myself and answer for it than hand your project down a chain.",
+  "aboutBio": "I design the site, write the code, and build the AI behind it, for clients nationwide. If something isn't worth building, I'll say so.",
+  "aboutSteps": [
+    {
+      "_key": "st1",
+      "title": "We talk",
+      "body": "About your business and where the work piles up. No sales pitch."
+    },
+    {
+      "_key": "st2",
+      "title": "I design and build it",
+      "body": "I draw it, then I code it."
+    },
+    {
+      "_key": "st3",
+      "title": "You own what ships",
+      "body": "Not licensed back to you. I'm a text away."
+    }
+  ],
+  "aboutPrimaryCtaLabel": "Start a conversation",
+  "aboutSecondaryCtaLabel": "See the work →",
+  "faqEyebrow": "Before you ask",
+  "faqTitle": "The questions I hear most",
+  "faqItems": [
+    {
+      "_key": "fq1",
+      "question": "How long does a project take?",
+      "answer": "Two to three weeks for a focused marketing site, counted from the day I have your copy and photos. Bigger builds and custom AI take longer. You'll get real dates before we start."
+    },
+    {
+      "_key": "fq2",
+      "question": "What does it cost, and how do you price?",
+      "answer": "A fixed price per project, never hourly. Most small business sites land in the low to mid four figures. Ecommerce and custom AI cost more. Tell me what you need and I'll send an honest quote."
+    },
+    {
+      "_key": "fq3",
+      "question": "Do I own the site, and can I edit it myself?",
+      "answer": "Yes. The code, domain, and content are yours. Most sites come with a simple editor for text and photos, or I can handle updates. No subscription you're stuck in."
+    },
+    {
+      "_key": "fq4",
+      "question": "You use AI. Does that mean my site will look generic?",
+      "answer": "No. I decide the layout, structure, and words for your business. The AI works behind the scenes on drafts and repetitive tasks. Everything you see is reviewed by me."
+    },
+    {
+      "_key": "fq5",
+      "question": "What if I just need a website, not AI?",
+      "answer": "Then that's what we build. I add AI only when it saves you real time or money."
+    },
+    {
+      "_key": "fq6",
+      "question": "Will Google, and AI tools like ChatGPT, actually find my site?",
+      "answer": "Yes. Every site ships with a sitemap, FAQ markup AI tools can read, and a robots.txt that lets AI crawlers in. For local businesses, I'll also tell you straight whether your Google Business Profile needs work."
+    }
+  ],
+  "contactEyebrow": "Get in touch",
+  "contactTitle": "Tell me what you're trying to build.",
+  "contactIntro": "A few sentences is plenty. You'll hear back from me within a day. No sales call."
+}

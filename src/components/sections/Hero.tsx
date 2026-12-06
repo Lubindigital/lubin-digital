@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "motion/react";
 import { portfolioItems } from "@/data/portfolio";
+import type { SiteContent } from "@/lib/lubin-content";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -21,9 +22,8 @@ const fade = {
   }),
 };
 
-const clients = ["Tahoe Teas", "ReForm Health", "Avergent", "NVHPHP", "Tica Lubin"];
-
-export function Hero() {
+export function Hero({ c }: { c: SiteContent }) {
+  const clients = c.heroClients;
   return (
     <section
       id="hero"
@@ -46,7 +46,7 @@ export function Hero() {
               animate="visible"
               className="eyebrow gradient-text mb-6"
             >
-              Independent Web &amp; AI Studio
+              {c.heroEyebrow}
             </motion.p>
 
             <motion.h1
@@ -56,9 +56,9 @@ export function Hero() {
               animate="visible"
               className="font-display text-on-ink text-[clamp(2.5rem,6vw,4.5rem)] leading-[1.05] mb-6 text-balance"
             >
-              Custom Websites{" "}
+              {c.heroHeadline}{" "}
               <span className="gradient-text">
-                and software that saves you time and money.
+                {c.heroHeadlineAccent}
               </span>
             </motion.h1>
 
@@ -69,8 +69,7 @@ export function Hero() {
               animate="visible"
               className="text-on-ink-soft text-lg leading-[1.6] max-w-[48ch] mb-8"
             >
-              Websites designed and coded from scratch, plus custom software that
-              takes the hand-work off your plate.
+              {c.heroIntro}
             </motion.p>
 
             <motion.div
@@ -84,13 +83,13 @@ export function Hero() {
                 href="#contact"
                 className="inline-flex items-center rounded-md bg-accent px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-accent-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-bg"
               >
-                Start a project
+                {c.heroPrimaryCtaLabel}
               </a>
               <a
                 href="#portfolio"
                 className="link-underline text-sm font-semibold text-on-ink"
               >
-                See the work &rarr;
+                {c.heroSecondaryCtaLabel}
               </a>
             </motion.div>
 
@@ -102,7 +101,7 @@ export function Hero() {
               animate="visible"
               className="mt-9 border-t border-hairline-on-ink pt-6"
             >
-              <p className="eyebrow text-on-ink-soft/70 mb-3">Worked with</p>
+              <p className="eyebrow text-on-ink-soft/70 mb-3">{c.heroClientsLabel}</p>
               <div className="flex flex-wrap gap-x-5 gap-y-2">
                 {clients.map((c) => (
                   <span key={c} className="text-sm font-medium text-on-ink-soft">

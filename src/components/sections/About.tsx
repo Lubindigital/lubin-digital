@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "motion/react";
+import type { SiteContent } from "@/lib/lubin-content";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -14,7 +15,7 @@ const fade = {
   }),
 };
 
-const steps = [
+const defaultSteps = [
   {
     n: "01",
     title: "We talk",
@@ -32,7 +33,8 @@ const steps = [
   },
 ];
 
-export function About() {
+export function About({ c }: { c: SiteContent }) {
+  const steps = defaultSteps.map((d, i) => ({ ...d, ...(c.aboutSteps[i] ?? {}) }));
   return (
     <section
       id="about"
@@ -48,7 +50,7 @@ export function About() {
             whileInView="visible"
             viewport={{ once: true, amount: 0.4 }}
           >
-            <p className="eyebrow gradient-text mb-6">Who you&apos;re working with</p>
+            <p className="eyebrow gradient-text mb-6">{c.aboutEyebrow}</p>
 
             {/* The person you'd be working with */}
             <figure className="max-w-[400px]">
@@ -76,8 +78,7 @@ export function About() {
             viewport={{ once: true, amount: 0.3 }}
             className="font-display text-on-ink text-[clamp(1.9rem,4vw,3.25rem)] leading-[1.12] text-balance"
           >
-            I&apos;d rather do the work myself and answer for it than hand your
-            project down a chain.
+            {c.aboutQuote}
           </motion.blockquote>
         </div>
 
@@ -91,9 +92,7 @@ export function About() {
           className="mt-16 md:mt-24 border-t border-hairline-on-ink pt-14 md:pt-16"
         >
           <p className="max-w-[58ch] text-on-ink-soft text-lg leading-[1.7]">
-            I design the site, write the code, and build the AI behind it, for
-            clients nationwide. If something isn&apos;t worth building, I&apos;ll
-            say so.
+            {c.aboutBio}
           </p>
         </motion.div>
 
@@ -132,13 +131,13 @@ export function About() {
             href="#contact"
             className="inline-flex items-center rounded-md bg-accent px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-accent-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/40 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-bg"
           >
-            Start a conversation
+            {c.aboutPrimaryCtaLabel}
           </a>
           <a
             href="#portfolio"
             className="link-underline text-sm font-semibold text-on-ink"
           >
-            See the work &rarr;
+            {c.aboutSecondaryCtaLabel}
           </a>
         </motion.div>
       </div>

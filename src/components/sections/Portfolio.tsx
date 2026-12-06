@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { portfolioItems, type PortfolioItem } from "@/data/portfolio";
+import type { SiteContent } from "@/lib/lubin-content";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 const MotionLink = motion.create(Link);
@@ -128,11 +129,20 @@ function WorkCard({ item, index }: { item: PortfolioItem; index: number }) {
   );
 }
 
-export function Portfolio() {
+export function Portfolio({ c }: { c: SiteContent }) {
   const aiFeatured = portfolioItems.find(
     (it) => it.group === "ai" && it.caseStudyPath,
   );
-  const webItems = portfolioItems.filter((it) => it.group === "web");
+  // The website cards come from the content file (Lubin Design can edit, add, remove and reorder them). Only an https
+  // link is followed; anything else renders as a card without a link target.
+  const webItems: PortfolioItem[] = c.webProjects.map((p) => ({
+    name: p.name,
+    category: p.category,
+    description: p.description,
+    image: p.image,
+    group: "web",
+    url: /^https:\/\//.test(p.url) ? p.url : undefined,
+  }));
 
   return (
     <section id="portfolio" className="bg-canvas-2 py-24 md:py-32">
@@ -145,9 +155,9 @@ export function Portfolio() {
           transition={{ duration: 0.6, ease }}
           className="mb-16 max-w-[640px]"
         >
-          <p className="eyebrow text-accent mb-4">Recent work</p>
+          <p className="eyebrow text-accent mb-4">{c.workEyebrow}</p>
           <h2 className="font-display text-4xl md:text-5xl text-ink leading-[1.05]">
-            Selected work
+            {c.workTitle}
           </h2>
         </motion.div>
 
@@ -155,8 +165,8 @@ export function Portfolio() {
         {aiFeatured && (
           <div className="mb-20 md:mb-24">
             <GroupHeading
-              eyebrow="AI systems"
-              title="Software that runs on its own"
+              eyebrow={c.aiGroupEyebrow}
+              title={c.aiGroupTitle}
             />
             <Featured item={aiFeatured} />
           </div>
@@ -166,15 +176,15 @@ export function Portfolio() {
         {webItems.length > 0 && (
           <div>
             <GroupHeading
-              eyebrow="Websites"
-              title="Built to order, shipped fast"
-              subtitle="Eight clients. Fast and clean on any phone."
+              eyebrow={c.webGroupEyebrow}
+              title={c.webGroupTitle}
+              subtitle={c.webGroupSubtitle}
             />
             {/* Centred flex, not a grid: an odd card count centres on the axis
                 instead of hanging left in an orphan row. */}
             <div className="flex flex-wrap justify-center gap-8">
               {webItems.map((item, i) => (
-                <WorkCard key={item.name} item={item} index={i} />
+                <WorkCard key={`${i}-${item.name}`} item={item} index={i} />
               ))}
             </div>
           </div>

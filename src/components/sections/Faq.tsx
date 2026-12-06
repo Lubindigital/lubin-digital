@@ -7,11 +7,12 @@ import {
   AccordionTrigger,
   AccordionContent,
 } from "@/components/ui/accordion";
-import { faqItems } from "@/data/faq";
+import type { SiteContent } from "@/lib/lubin-content";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-export function Faq() {
+export function Faq({ c }: { c: SiteContent }) {
+  const faqItems = c.faqItems;
   // Structured data — built from the same source as the visible Q&As,
   // so the two can never drift apart.
   const faqJsonLd = {
@@ -42,9 +43,9 @@ export function Faq() {
           transition={{ duration: 0.6, ease }}
           className="mb-10 md:mb-12"
         >
-          <p className="eyebrow text-accent mb-4">Before you ask</p>
+          <p className="eyebrow text-accent mb-4">{c.faqEyebrow}</p>
           <h2 className="font-display text-4xl md:text-5xl text-ink leading-[1.05] mb-4">
-            The questions I hear most
+            {c.faqTitle}
           </h2>
           <p className="text-ink-soft text-lg leading-[1.6] max-w-[60ch]">
             Something else?{" "}
